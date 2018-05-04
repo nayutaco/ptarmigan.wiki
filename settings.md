@@ -7,12 +7,21 @@ sudo add-apt-repository ppa:bitcoin/bitcoin
 sudo apt update && sudo apt install -y bitcoind
 ```
 
-* 
+* /home/abc/.bitcoin/bitcoin.conf
+  * `abc` is user account(group: `def`)
+
+```text
+rpcuser=bitcoinuser
+rpcpassword=bitcoinpassword
+server=1
+txindex=1
+testnet=1
+```
 
 ### startup
 
 * /etc/systemd/system/bitcoind.service
-  * use local account setting(user:group=abc:def)
+  * use local account setting(user:group=`abc`:`def`)
 
 ```text
 [Unit]
