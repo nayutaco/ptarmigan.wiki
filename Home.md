@@ -1,7 +1,7 @@
-雷鳥
+Ptarmigan
 ====
 
-`ptarmigan` is Lightning Network implementation.
+`ptarmigan` is [BOLT compliant](https://github.com/lightningnetwork/lightning-rfc) Lightning Network implementation.
 
 ![Ptarmigan](https://raw.githubusercontent.com/nayutaco/ptarmigan/development/docs/images/ptarmigan_text.png)
 
